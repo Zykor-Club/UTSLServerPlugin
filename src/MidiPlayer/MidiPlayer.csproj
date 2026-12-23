@@ -15,7 +15,7 @@
         （见 AssemblyInfo.cs 的 [assembly: ModuleDependencies<...>] 与 UTSL 自带的 Atelier 插件）。
     -->
     <ItemGroup>
-        <PackageReference Include="Melanchall.DryWetMidi" Version="8.0.3"/>
+        <PackageReference Include="Melanchall.DryWetMidi" Version="9.0.0"/>
     </ItemGroup>
 
 </Project>
